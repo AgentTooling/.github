@@ -16,6 +16,7 @@ Each toolkit installs on its own: point your agent at the repository's install i
 | [goal-ledger](https://github.com/AgentTooling/goal-ledger) | A git-tracked execution record for multi-phase work: crash recovery, planner/executor handoff, branch isolation, and safe squash. |
 | [dox](https://github.com/AgentTooling/dox) | A documentation-tree framework (`DOX.md` files walked root to leaf) that gives agents precise project context before every edit. |
 | [herdr-subagent](https://github.com/AgentTooling/herdr-subagent) | Run opencode, agy, codex, or claude as a visible, steerable pseudo-subagent in a herdr pane. |
+| [session-wrap-up](https://github.com/AgentTooling/session-wrap-up) | Close a working session cleanly: find uncommitted work, leftovers, and open topics, tidy up what is safe, and write a handover for the next session. |
 
 ### Testing and the web
 
